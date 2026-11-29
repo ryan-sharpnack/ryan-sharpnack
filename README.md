@@ -91,9 +91,10 @@ My independent cybersecurity research has received acceptance for presentation o
 
 ## Connect With Me
 
-- **YouTube:** [The Help Desk Project] (https://www.youtube.com/@thehelpdeskproject)
+- **YouTube:** [The Help Desk Project](https://www.youtube.com/@thehelpdeskproject)
 - **YouTube:** [Orange County Networking](https://www.youtube.com/@orangecountynetworking)
 - **LinkedIn:** [Ryan Sharpnack](https://www.linkedin.com/in/ryan-sharpnack/)
+- **beehiiv:** [The Help Desk Project](https://the-help-desk-project.beehiiv.com/)
 
 ---
 
